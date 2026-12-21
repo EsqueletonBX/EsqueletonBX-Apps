@@ -1,1 +1,1 @@
-fetch('versiones.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{for(const e of document.querySelectorAll('[data-v]')){const v=d[e.dataset.v];if(v&&v.version)e.textContent=v.version}}).catch(()=>{});
+for(const e of document.querySelectorAll('[data-v]'))fetch('https://api.github.com/repos/EsqueletonBX/'+e.dataset.v+'/releases/latest').then(r=>r.ok?r.json():{}).then(d=>{const v=/\d+(\.\d+)+/.exec(d.tag_name||'');if(v)e.textContent='versión '+v[0]}).catch(()=>{});

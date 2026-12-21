@@ -1,16 +1,18 @@
 # EsqueletonBX Apps
 
+Este repositorio es la página web. Cada programa tiene el suyo, con todas sus versiones.
+
 Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, para usar en lugar de los que ya vienen instalados.
 
 **Página:** https://esqueletonbx.github.io/
 
 ![Los tres programas](img/portada.png)
 
-| | Programa | En lugar | Descargar |
-|---|---|---|---|
-| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar 2.2.4**](https://esqueletonbx.github.io/descargas/CalculadoraModerna-Instalador.exe) |
-| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar 1.4.4**](https://esqueletonbx.github.io/descargas/BlocModerno-Instalador.exe) |
-| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar 1.1.4**](https://esqueletonbx.github.io/descargas/GrabadoraModerna-Instalador.exe) |
+| | Programa | En lugar | Última versión | Versiones |
+|---|---|---|---|---|
+| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar**](https://github.com/EsqueletonBX/Calculadora-Moderna/releases/latest/download/CalculadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Calculadora-Moderna/releases) |
+| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-Moderno/releases/latest/download/BlocModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-Moderno/releases) |
+| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-Moderna/releases/latest/download/GrabadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-Moderna/releases) |
 
 ## Calculadora Moderna
 
@@ -53,7 +55,7 @@ No. Los programas están hechos con AutoHotkey 2.0.35 y compilados a .exe, así 
 
 **El navegador o Windows me muestra una advertencia**
 
-Pasa con programas nuevos que no tienen una firma digital paga. En Edge, abrí los tres puntos de la descarga y elegí «Conservar». Si aparece «Windows protegió su PC», tocá «Más información» y «Ejecutar de todas formas». Hacelo solo si lo bajaste de esta página.
+Pasa con programas nuevos que no tienen una firma digital paga. En Edge, abrí los tres puntos de la descarga y elegí «Conservar». Si aparece «Windows protegió su PC», tocá «Más información» y «Ejecutar de todas formas». Hacelo solo si lo bajaste de esta página o de los repositorios de EsqueletonBX en GitHub.
 
 **¿Cómo se actualizan?**
 

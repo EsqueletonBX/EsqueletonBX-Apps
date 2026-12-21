@@ -1,17 +1,17 @@
 {
   "CalculadoraModerna": {
-    "version": "2.2.4",
+    "version": "2.2.5",
     "archivo": "descargas/CalculadoraModerna-Instalador.exe",
-    "novedades": "Podés elegir cada cuánto se buscan actualizaciones"
+    "novedades": "Desde ahora cada programa se actualiza desde su propio repositorio"
   },
   "BlocModerno": {
-    "version": "1.4.4",
+    "version": "1.4.5",
     "archivo": "descargas/BlocModerno-Instalador.exe",
-    "novedades": "Podés elegir cada cuánto se buscan actualizaciones"
+    "novedades": "Desde ahora cada programa se actualiza desde su propio repositorio"
   },
   "GrabadoraModerna": {
-    "version": "1.1.4",
+    "version": "1.1.5",
     "archivo": "descargas/GrabadoraModerna-Instalador.exe",
-    "novedades": "Podés elegir cada cuánto se buscan actualizaciones"
+    "novedades": "Desde ahora cada programa se actualiza desde su propio repositorio"
   }
 }
