@@ -8,9 +8,9 @@ Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, p
 
 | | Programa | En lugar | Descargar |
 |---|---|---|---|
-| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar 2.2.2**](https://esqueletonbx.github.io/descargas/CalculadoraModerna-Instalador.exe) |
-| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar 1.4.2**](https://esqueletonbx.github.io/descargas/BlocModerno-Instalador.exe) |
-| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar 1.1.2**](https://esqueletonbx.github.io/descargas/GrabadoraModerna-Instalador.exe) |
+| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar 2.2.3**](https://esqueletonbx.github.io/descargas/CalculadoraModerna-Instalador.exe) |
+| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar 1.4.3**](https://esqueletonbx.github.io/descargas/BlocModerno-Instalador.exe) |
+| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar 1.1.3**](https://esqueletonbx.github.io/descargas/GrabadoraModerna-Instalador.exe) |
 
 ## Calculadora Moderna
 
