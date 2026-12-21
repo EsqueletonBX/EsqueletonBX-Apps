@@ -1,17 +1,17 @@
 {
   "CalculadoraModerna": {
-    "version": "2.2.0",
+    "version": "2.2.1",
     "archivo": "descargas/CalculadoraModerna-Instalador.exe",
-    "novedades": "Ahora se actualiza sola desde Ajustes"
+    "novedades": "Colores de Mica, Acrílico y Sólido corregidos, y fondo Grafito opcional"
   },
   "BlocModerno": {
-    "version": "1.4.0",
+    "version": "1.4.1",
     "archivo": "descargas/BlocModerno-Instalador.exe",
-    "novedades": "Íconos propios para cada tipo de archivo y actualizaciones desde Ajustes"
+    "novedades": "Colores de Mica, Acrílico y Sólido corregidos, y fondo Grafito opcional"
   },
   "GrabadoraModerna": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "archivo": "descargas/GrabadoraModerna-Instalador.exe",
-    "novedades": "Ahora se actualiza sola desde Ajustes"
+    "novedades": "Colores de Mica, Acrílico y Sólido corregidos, y fondo Grafito opcional"
   }
 }

@@ -16,5 +16,5 @@
 - ¿Qué datos envían? Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
 - ¿Qué necesito para usarlos? Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos de administrador.
 - ¿Combinan con rustyfiles? Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
-- ¿Por qué Mica, Mica Alt y Acrílico se ven iguales? Porque esos tres los dibuja Windows. Si en Configuración, Personalización, Colores están apagados los efectos de transparencia, o tu versión de Windows no los admite, los tres se ven lisos, igual que Sólido. HyperGlass lo dibuja el programa, así que se ve siempre.
+- ¿Por qué Mica y Mica Alt se ven iguales? Porque esos materiales, y también Acrílico, los dibuja Windows. Si en Configuración, Personalización, Colores están apagados los efectos de transparencia, o tu versión de Windows no los admite, quedan lisos: Mica y Mica Alt iguales a Sólido, y Acrílico en un gris más claro. HyperGlass lo dibuja el programa, así que se ve siempre.
 - ¿Cómo los desinstalo? Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.

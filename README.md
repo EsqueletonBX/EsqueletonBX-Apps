@@ -8,9 +8,9 @@ Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, p
 
 | | Programa | En lugar | Descargar |
 |---|---|---|---|
-| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar 2.2.0**](https://esqueletonbx.github.io/descargas/CalculadoraModerna-Instalador.exe) |
-| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar 1.4.0**](https://esqueletonbx.github.io/descargas/BlocModerno-Instalador.exe) |
-| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar 1.1.0**](https://esqueletonbx.github.io/descargas/GrabadoraModerna-Instalador.exe) |
+| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar 2.2.1**](https://esqueletonbx.github.io/descargas/CalculadoraModerna-Instalador.exe) |
+| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar 1.4.1**](https://esqueletonbx.github.io/descargas/BlocModerno-Instalador.exe) |
+| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar 1.1.1**](https://esqueletonbx.github.io/descargas/GrabadoraModerna-Instalador.exe) |
 
 ## Calculadora Moderna
 
@@ -71,9 +71,9 @@ Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos
 
 Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
 
-**¿Por qué Mica, Mica Alt y Acrílico se ven iguales?**
+**¿Por qué Mica y Mica Alt se ven iguales?**
 
-Porque esos tres los dibuja Windows. Si en Configuración, Personalización, Colores están apagados los efectos de transparencia, o tu versión de Windows no los admite, los tres se ven lisos, igual que Sólido. HyperGlass lo dibuja el programa, así que se ve siempre.
+Porque esos materiales, y también Acrílico, los dibuja Windows. Si en Configuración, Personalización, Colores están apagados los efectos de transparencia, o tu versión de Windows no los admite, quedan lisos: Mica y Mica Alt iguales a Sólido, y Acrílico en un gris más claro. HyperGlass lo dibuja el programa, así que se ve siempre.
 
 **¿Cómo los desinstalo?**
 
