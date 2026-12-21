@@ -1,17 +1,17 @@
 {
   "CalculadoraModerna": {
-    "version": "2.2.3",
+    "version": "2.2.4",
     "archivo": "descargas/CalculadoraModerna-Instalador.exe",
-    "novedades": "Desplazamiento más fluido en Ajustes"
+    "novedades": "Podés elegir cada cuánto se buscan actualizaciones"
   },
   "BlocModerno": {
-    "version": "1.4.3",
+    "version": "1.4.4",
     "archivo": "descargas/BlocModerno-Instalador.exe",
-    "novedades": "Desplazamiento más fluido en Ajustes"
+    "novedades": "Podés elegir cada cuánto se buscan actualizaciones"
   },
   "GrabadoraModerna": {
-    "version": "1.1.3",
+    "version": "1.1.4",
     "archivo": "descargas/GrabadoraModerna-Instalador.exe",
-    "novedades": "Desplazamiento más fluido en Ajustes"
+    "novedades": "Podés elegir cada cuánto se buscan actualizaciones"
   }
 }
