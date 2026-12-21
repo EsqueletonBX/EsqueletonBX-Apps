@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esqueletonbx.github.io/sitemap.xml

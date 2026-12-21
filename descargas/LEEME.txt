@@ -1,0 +1,5 @@
+﻿En esta carpeta van los tres instaladores compilados:
+
+CalculadoraModerna-Instalador.exe
+BlocModerno-Instalador.exe
+GrabadoraModerna-Instalador.exe

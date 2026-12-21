@@ -1,0 +1,1 @@
+fetch('versiones.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{for(const e of document.querySelectorAll('[data-v]')){const v=d[e.dataset.v];if(v&&v.version)e.textContent=v.version}}).catch(()=>{});

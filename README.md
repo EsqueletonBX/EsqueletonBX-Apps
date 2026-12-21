@@ -1,0 +1,74 @@
+# EsqueletonBX Apps
+
+Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, para usar en lugar de los que ya vienen instalados.
+
+**Página:** https://esqueletonbx.github.io/
+
+![Los tres programas](img/portada.png)
+
+| | Programa | En lugar | Descargar |
+|---|---|---|---|
+| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar 2.2.0**](https://esqueletonbx.github.io/descargas/CalculadoraModerna-Instalador.exe) |
+| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar 1.4.0**](https://esqueletonbx.github.io/descargas/BlocModerno-Instalador.exe) |
+| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar 1.1.0**](https://esqueletonbx.github.io/descargas/GrabadoraModerna-Instalador.exe) |
+
+## Calculadora Moderna
+
+Quince secciones en una sola ventana: desde la cuenta rápida hasta gráficas, matrices y préstamos.
+
+- **Cuentas de todos los días.** Escribís la cuenta entera, con paréntesis y porcentajes, y queda en el historial.
+- **Dólar y monedas.** Oficial, blue, MEP, CCL, tarjeta y cripto, además de euro, real y otras. Las cotizaciones se traen de internet.
+- **Finanzas.** IVA, descuentos, préstamos, plazo fijo, contado o cuotas, inflación y aumentos.
+- **Para estudiar.** Científica, gráficas de hasta cuatro funciones, ecuaciones, matrices, estadística y geometría.
+- **Para programar.** Binario, octal, decimal y hexadecimal, con los bits a la vista.
+- **Conversor y fechas.** Unidades, días entre fechas, edad, números romanos y más.
+
+## Bloc Moderno
+
+Pestañas, formato, tablas y versiones anteriores, con la rapidez de un bloc de notas.
+
+- **Lo que no guardaste, vuelve.** Hace una copia cada pocos segundos. Si se corta la luz, al abrirlo está todo como lo dejaste.
+- **Formato y tablas.** Títulos, negrita, listas, enlaces y tablas. Se guarda como Markdown, así lo abre cualquier editor.
+- **Versiones anteriores.** Conserva las últimas 20 versiones de cada archivo, para volver atrás.
+- **Buscar y reemplazar.** Con mayúsculas, palabra completa y expresiones regulares.
+- **Escribir mejor.** Usa el corrector de tu Windows y puede leer el texto en voz alta.
+- **Un ícono para cada archivo.** Los txt, ini, json, csv y otros tipos se distinguen de un vistazo.
+
+## Grabadora Moderna
+
+Con onda en vivo, marcas y recorte, sin tener que abrir otro programa para editar.
+
+- **El sonido de la PC.** Graba lo que se escucha en los parlantes, solo o junto con el micrófono.
+- **Recortar.** Conservás una parte o la quitás, en una copia o sobre la original.
+- **Cinco formatos.** M4A, MP3, WMA, FLAC y WAV, y podés exportar de uno a otro.
+- **Velocidad.** De 0,5x a 3x sin que cambie el tono de la voz.
+- **Si se corta la luz.** La grabación se recupera la próxima vez que lo abrís.
+- **Desde cualquier programa.** Con Ctrl+Alt+G empieza y termina de grabar, aunque esté minimizada.
+
+## Preguntas frecuentes
+
+**¿Necesito instalar AutoHotkey?**
+
+No. Los programas están hechos con AutoHotkey 2.0.35 y compilados a .exe, así que funcionan solos.
+
+**El navegador o Windows me muestra una advertencia**
+
+Pasa con programas nuevos que no tienen una firma digital paga. En Edge, abrí los tres puntos de la descarga y elegí «Conservar». Si aparece «Windows protegió su PC», tocá «Más información» y «Ejecutar de todas formas». Hacelo solo si lo bajaste de esta página.
+
+**¿Cómo se actualizan?**
+
+Una vez por día buscan si hay una versión nueva y te avisan. La instalás cuando quieras, desde Ajustes, con un botón. También podés buscarla en el momento o apagar la búsqueda.
+
+**¿Qué datos envían?**
+
+Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
+
+**¿Qué necesito para usarlos?**
+
+Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos de administrador.
+
+**¿Cómo los desinstalo?**
+
+Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
+
+Hecho por EsqueletonBX con AutoHotkey 2.0.35.
