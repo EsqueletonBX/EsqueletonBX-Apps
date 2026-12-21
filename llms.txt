@@ -15,5 +15,6 @@
 - ¿Cómo se actualizan? Una vez por día buscan si hay una versión nueva y te avisan. La instalás cuando quieras, desde Ajustes, con un botón. También podés buscarla en el momento o apagar la búsqueda.
 - ¿Qué datos envían? Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
 - ¿Qué necesito para usarlos? Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos de administrador.
-- ¿Combinan con rustyfiles? Sí. Tienen un estilo parecido y los mismos materiales: Mica, Mica Alt, Acrílico, Sólido y HyperGlass. Se eligen en Ajustes. Son proyectos distintos: rustyfiles lo hace otro autor.
+- ¿Combinan con rustyfiles? Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
+- ¿Por qué Mica, Mica Alt y Acrílico se ven iguales? Porque esos tres los dibuja Windows. Si en Configuración, Personalización, Colores están apagados los efectos de transparencia, o tu versión de Windows no los admite, los tres se ven lisos, igual que Sólido. HyperGlass lo dibuja el programa, así que se ve siempre.
 - ¿Cómo los desinstalo? Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.

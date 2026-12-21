@@ -69,7 +69,11 @@ Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos
 
 **¿Combinan con rustyfiles?**
 
-Sí. Tienen un estilo parecido y los mismos materiales: Mica, Mica Alt, Acrílico, Sólido y HyperGlass. Se eligen en Ajustes. Son proyectos distintos: rustyfiles lo hace otro autor.
+Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
+
+**¿Por qué Mica, Mica Alt y Acrílico se ven iguales?**
+
+Porque esos tres los dibuja Windows. Si en Configuración, Personalización, Colores están apagados los efectos de transparencia, o tu versión de Windows no los admite, los tres se ven lisos, igual que Sólido. HyperGlass lo dibuja el programa, así que se ve siempre.
 
 **¿Cómo los desinstalo?**
 
