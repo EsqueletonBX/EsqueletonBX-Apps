@@ -67,6 +67,10 @@ Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calcu
 
 Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos de administrador.
 
+**¿Combinan con rustyfiles?**
+
+Sí. Tienen un estilo parecido y los mismos materiales: Mica, Mica Alt, Acrílico, Sólido y HyperGlass. Se eligen en Ajustes. Son proyectos distintos: rustyfiles lo hace otro autor.
+
 **¿Cómo los desinstalo?**
 
 Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
