@@ -4,7 +4,7 @@ Este repositorio es la página web. Cada programa tiene el suyo, con todas sus v
 
 Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, para usar en lugar de los que ya vienen instalados.
 
-**Página:** https://esqueletonbx.github.io/
+**Página:** https://esqueletonbxapp.netlify.app/
 
 ![Los tres programas](img/portada.png)
 
