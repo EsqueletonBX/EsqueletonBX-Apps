@@ -71,10 +71,6 @@ Windows 10 u 11 de 64 bits. Se instalan solo para tu usuario y no piden permisos
 
 Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres. Son proyectos distintos: rustyfiles lo hace otro autor.
 
-**¿Por qué Mica y Mica Alt se ven iguales?**
-
-Porque esos materiales, y también Acrílico, los dibuja Windows. Si en Configuración, Personalización, Colores están apagados los efectos de transparencia, o tu versión de Windows no los admite, quedan lisos: Mica y Mica Alt iguales a Sólido, y Acrílico en un gris más claro. HyperGlass lo dibuja el programa, así que se ve siempre.
-
 **¿Cómo los desinstalo?**
 
 Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
