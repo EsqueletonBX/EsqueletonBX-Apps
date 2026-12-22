@@ -4,7 +4,7 @@ Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, p
 
 **Página:** https://esqueletonbxapp.netlify.app/
 
-![Los programas](img/portada.png)
+![Los programas](img/portada-4.png)
 
 | | Programa | En lugar | Última versión | Versiones |
 |---|---|---|---|---|
