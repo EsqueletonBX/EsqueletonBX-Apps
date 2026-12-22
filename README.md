@@ -4,13 +4,14 @@ Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, p
 
 **Página:** https://esqueletonbxapp.netlify.app/
 
-![Los tres programas](img/portada.png)
+![Los programas](img/portada.png)
 
 | | Programa | En lugar | Última versión | Versiones |
 |---|---|---|---|---|
-| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbx.github.io/calculadora.html) | de la Calculadora de Windows | [**Descargar**](https://github.com/EsqueletonBX/Calculadora-Moderna/releases/latest/download/CalculadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Calculadora-Moderna/releases) |
-| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbx.github.io/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-Moderno/releases/latest/download/BlocModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-Moderno/releases) |
-| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbx.github.io/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-Moderna/releases/latest/download/GrabadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-Moderna/releases) |
+| <img src="img/calculadora.png" width="40" alt=""> | [Calculadora Moderna](https://esqueletonbxapp.netlify.app/calculadora.html) | de la Calculadora de Windows | [**Descargar**](https://github.com/EsqueletonBX/Calculadora-Moderna/releases/latest/download/CalculadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Calculadora-Moderna/releases) |
+| <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbxapp.netlify.app/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-Moderno/releases/latest/download/BlocModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-Moderno/releases) |
+| <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbxapp.netlify.app/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-Moderna/releases/latest/download/GrabadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-Moderna/releases) |
+| <img src="img/ejecutar.png" width="40" alt=""> | [Ejecutar Moderno](https://esqueletonbxapp.netlify.app/ejecutar.html) | del Ejecutar de Windows | [**Descargar**](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases) |
 
 ## Calculadora Moderna
 
@@ -45,6 +46,17 @@ Con onda en vivo, marcas y recorte, sin tener que abrir otro programa para edita
 - **Si se corta la luz.** La grabación se recupera la próxima vez que lo abrís.
 - **Desde cualquier programa.** Con Ctrl+Alt+G empieza y termina de grabar, aunque esté minimizada.
 
+## Ejecutar Moderno
+
+Sugiere mientras escribís, abre varias cosas con una sola palabra y busca en internet lo que no es un comando.
+
+- **Se abre con Win+R.** Reemplaza al cuadro de Windows desde que prendés la PC. El original sigue a un clic, en Ajustes.
+- **Tus propios comandos.** Una palabra abre un programa, un archivo, una carpeta o una página. También podés soltar un archivo en la ventana.
+- **Varias cosas a la vez.** Un mismo comando puede abrir, por ejemplo, un juego, una página y una carpeta juntos.
+- **Sugerencias mientras escribís.** Tus comandos, lo que abriste antes, los programas del menú Inicio, rutas de carpetas y unos 60 comandos de Windows explicados en español.
+- **Buscar en internet.** Si lo que escribís no es un comando, lo busca en Google, Bing o DuckDuckGo.
+- **Íconos y ubicación.** Cada sugerencia muestra el ícono del programa, y con clic derecho abrís la carpeta donde está.
+
 ## Preguntas frecuentes
 
 **¿Necesito instalar AutoHotkey?**
@@ -57,11 +69,15 @@ Pasa con programas nuevos que no tienen una firma digital paga. En Edge, abrí l
 
 **¿Cómo se actualizan?**
 
-Buscan solos si hay una versión nueva y te avisan. La instalás cuando quieras, desde Ajustes, con un botón. Ahí también elegís cada cuánto se busca: cada vez que lo abrís, cada hora, una vez por día, una vez por semana o nunca. Si tenés una versión anterior a Calculadora 2.2.2, Bloc 1.4.2 o Grabadora 1.1.2 y dice que la descarga llegó incompleta, bajá el instalador de esta página y abrilo encima: se arregla solo esa vez.
+Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La instalás cuando quieras, con un botón. En Ajustes podés cambiar cada cuánto se busca: cada hora, una vez por día, una vez por semana o nunca. Si tenés una versión anterior a Calculadora 2.2.2, Bloc 1.4.2 o Grabadora 1.1.2 y dice que la descarga llegó incompleta, bajá el instalador de esta página y abrilo encima: se arregla solo esa vez.
 
 **¿Qué datos envían?**
 
 Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
+
+**¿Consumen mucha memoria?**
+
+No. Abiertos y sin usar, la Calculadora Moderna y Ejecutar Moderno ocupan unos 8 MB de memoria cada uno, la Grabadora Moderna unos 15 MB y el Bloc Moderno unos 17 MB, con menos del 1 % del procesador. Medido en una PC con un Intel N95; con archivos grandes o grabando, usan algo más.
 
 **¿Qué necesito para usarlos?**
 
