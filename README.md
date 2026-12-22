@@ -1,6 +1,6 @@
 # EsqueletonBX Apps
 
-Programas gratis para Windows 10 y 11 (64 bits), en español y sin publicidad, para usar en lugar de los que ya vienen instalados.
+Programas gratis para Windows 10 y 11 (64 bits), en español e inglés y sin publicidad, para usar en lugar de los que ya vienen instalados.
 
 **Página:** https://esqueletonbxapp.netlify.app/
 
