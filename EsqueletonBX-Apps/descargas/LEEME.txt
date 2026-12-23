@@ -1,7 +1,0 @@
-﻿Estos instaladores son para quienes tienen una versión anterior a Calculadora 2.2.5, Bloc 1.4.5 o Grabadora 1.1.5: esas versiones buscan la actualización acá.
-Las versiones nuevas se publican en el repositorio de cada programa.
-
-
-CalculadoraModerna-Instalador.exe
-BlocModerno-Instalador.exe
-GrabadoraModerna-Instalador.exe
