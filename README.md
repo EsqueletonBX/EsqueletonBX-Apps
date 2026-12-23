@@ -12,6 +12,7 @@ Programas gratis para Windows 10 y 11 (64 bits), en español e inglés y sin pub
 | <img src="img/bloc.png" width="40" alt=""> | [Bloc Moderno](https://esqueletonbxapp.netlify.app/bloc-de-notas.html) | del Bloc de notas de Windows | [**Descargar**](https://github.com/EsqueletonBX/Bloc-Moderno/releases/latest/download/BlocModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Bloc-Moderno/releases) |
 | <img src="img/grabadora.png" width="40" alt=""> | [Grabadora Moderna](https://esqueletonbxapp.netlify.app/grabadora-de-sonido.html) | de la Grabadora de sonidos de Windows | [**Descargar**](https://github.com/EsqueletonBX/Grabadora-Moderna/releases/latest/download/GrabadoraModerna-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Grabadora-Moderna/releases) |
 | <img src="img/ejecutar.png" width="40" alt=""> | [Ejecutar Moderno](https://esqueletonbxapp.netlify.app/ejecutar.html) | del Ejecutar de Windows | [**Descargar**](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases/latest/download/EjecutarModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Ejecutar-Moderno/releases) |
+| <img src="img/reloj.png" width="40" alt=""> | [Reloj Moderno](https://esqueletonbxapp.netlify.app/reloj.html) | del Reloj de Windows | [**Descargar**](https://github.com/EsqueletonBX/Reloj-Moderno/releases/latest/download/RelojModerno-Instalador.exe) | [Todas](https://github.com/EsqueletonBX/Reloj-Moderno/releases) |
 
 ## Calculadora Moderna
 
@@ -57,6 +58,17 @@ Sugiere mientras escribís, abre varias cosas con una sola palabra y busca en in
 - **Buscar en internet.** Si lo que escribís no es un comando, lo busca en Google, Bing o DuckDuckGo.
 - **Íconos y ubicación.** Cada sugerencia muestra el ícono del programa, y con clic derecho abrís la carpeta donde está.
 
+## Reloj Moderno
+
+Sigue junto a la hora de Windows con la ventana cerrada, así las alarmas suenan igual.
+
+- **Alarmas.** Elegís los días, el sonido y cuánto se pospone. Si la PC está suspendida, Windows la despierta un minuto antes para que suene.
+- **Temporizadores.** Varios a la vez, con botones para sumar 1, 5 o 10 minutos sin pararlos.
+- **Pantalla completa.** Un reloj grande para la mesa de luz, con un modo tenue en rojo. Mientras está abierto, la pantalla no se apaga.
+- **Cronómetro y reloj mundial.** Vueltas con la más rápida y la más lenta, y unas 90 ciudades con su diferencia horaria.
+- **Enfoque.** Bloques de foco con descansos cortos y largos, y la cuenta de los que hiciste en el día.
+- **Ventanita y atajos.** Un temporizador o el enfoque en una ventanita que queda arriba de todo, y atajos de teclado que elegís vos.
+
 ## Preguntas frecuentes
 
 **¿Necesito instalar AutoHotkey?**
@@ -77,7 +89,7 @@ Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calcu
 
 **¿Cuánta memoria usan?**
 
-Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora Moderna usa de 7 a 16 MB, el Bloc Moderno de 3 a 18 MB, la Grabadora Moderna de 1 a 18 MB y Ejecutar Moderno de 2 a 15 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB y la Grabadora de sonidos unos 53 MB.
+Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora Moderna usa de 7 a 16 MB, el Bloc Moderno de 3 a 18 MB, la Grabadora Moderna de 1 a 18 MB, Ejecutar Moderno de 2 a 15 MB y el Reloj Moderno de 1 a 17 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB y la Grabadora de sonidos unos 53 MB.
 
 **¿Qué necesito para usarlos?**
 

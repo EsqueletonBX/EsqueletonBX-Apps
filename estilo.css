@@ -1,12 +1,12 @@
 @font-face{font-family:Rubik;src:url(img/rubik.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{--tinta:#16203a;--tinta2:#46506b;--papel:#fff;--linea:#d5dbe6;--calc:#8ed4ff;--bloc:#ffdf6e;--grab:#ff9c93;--ejec:#a6e3a1;--lado:clamp(20px,5vw,72px)}
+:root{--tinta:#16203a;--tinta2:#46506b;--papel:#fff;--linea:#d5dbe6;--calc:#8ed4ff;--bloc:#ffdf6e;--grab:#ff9c93;--ejec:#a6e3a1;--reloj:#c9b6ff;--lado:clamp(20px,5vw,72px)}
 *{box-sizing:border-box}
 html{color-scheme:light;scroll-behavior:smooth}
 body{margin:0;background:var(--papel);color:var(--tinta);font:400 1.0625rem/1.6 Rubik,"Segoe UI",sans-serif}
 h1,h2{line-height:1.1;font-weight:600;letter-spacing:-.02em;margin:0;text-wrap:balance}
 p{margin:0}a{color:inherit;text-underline-offset:.18em}img{display:block;max-width:100%;height:auto}
 :focus-visible{outline:3px solid var(--tinta);outline-offset:3px;border-radius:4px}
-.calc{--c:var(--calc)}.bloc{--c:var(--bloc)}.grab{--c:var(--grab)}.ejec{--c:var(--ejec)}
+.calc{--c:var(--calc)}.bloc{--c:var(--bloc)}.grab{--c:var(--grab)}.ejec{--c:var(--ejec)}.reloj{--c:var(--reloj)}
 .estilo{--c:var(--tinta)}
 .salto{position:absolute;left:-999px}.salto:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:9}
 header{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:center;justify-content:space-between;padding:20px var(--lado)}
@@ -15,7 +15,8 @@ nav{display:flex;flex-wrap:wrap;gap:4px 24px}nav a{text-decoration:none;padding:
 .inicio{padding:clamp(28px,5vw,64px) var(--lado) clamp(32px,4vw,56px)}
 .inicio h1{font-size:clamp(2.25rem,5.4vw,4.5rem);max-width:17em}
 .inicio p{font-size:clamp(1.125rem,1.6vw,1.375rem);color:var(--tinta2);max-width:36em;margin-top:20px}
-.tres{display:grid;grid-template-columns:repeat(4,1fr)}
+.tres{display:grid;grid-template-columns:repeat(5,1fr)}
+@media(max-width:1500px){.tres{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:1180px){.tres{grid-template-columns:repeat(2,1fr)}}
 .tres article{background:var(--c);padding:32px clamp(20px,3vw,40px) 0;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden}
 .tres h2{font-size:clamp(1.5rem,2.2vw,2rem);margin-top:16px}.tres h2 a{text-decoration:none}.tres h2 a:hover{text-decoration:underline;text-decoration-thickness:3px}
