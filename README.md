@@ -91,4 +91,4 @@ Sí, tienen un estilo parecido y se elige en Ajustes, con los mismos nombres: Mi
 
 Como cualquier otro: Configuración, Aplicaciones, Aplicaciones instaladas.
 
-Hecho por EsqueletonBX con AutoHotkey 2.0.35.
+Hecho por mi (EsqueletonBX) con AutoHotkey 2.0.35.
