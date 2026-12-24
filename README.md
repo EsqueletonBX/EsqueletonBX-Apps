@@ -30,11 +30,14 @@ Quince secciones en una sola ventana: desde la cuenta rápida hasta gráficas, m
 Pestañas, formato, tablas y versiones anteriores, con la rapidez de un bloc de notas.
 
 - **Lo que no guardaste, vuelve.** Hace una copia cada pocos segundos. Si se corta la luz, al abrirlo está todo como lo dejaste.
-- **Formato y tablas.** Títulos, negrita, listas, enlaces y tablas. Se guarda como Markdown, así lo abre cualquier editor.
+- **Formato y tablas.** Títulos, negrita, listas, enlaces y tablas de verdad: el texto largo baja de renglón adentro de la celda. Se guarda como Markdown, así lo abre cualquier editor.
 - **Versiones anteriores.** Conserva las últimas 20 versiones de cada archivo, para volver atrás.
 - **Buscar y reemplazar.** Con mayúsculas, palabra completa y expresiones regulares.
 - **Escribir mejor.** Usa el corrector de tu Windows y puede leer el texto en voz alta.
 - **Un ícono para cada archivo.** Los txt, ini, json, csv y otros tipos se distinguen de un vistazo.
+- **Herramientas de escritura.** Un lápiz para reescribir, resumir o cambiar el tono de un texto. Se abre en Copilot o ChatGPT, en tu navegador, y se puede apagar.
+- **Plantillas.** Empezá una nota desde una lista de compras, de tareas, un acta de reunión o un diario. También podés guardar las tuyas.
+- **Vista previa e impresión.** Mirá las hojas antes de imprimir y elegí papel, orientación, márgenes y si va el nombre o el número de página.
 
 ## Grabadora Moderna
 
@@ -85,11 +88,11 @@ Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La insta
 
 **¿Qué datos envían?**
 
-Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones.
+Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones. En el Bloc Moderno, si usás las herramientas de escritura, el texto que elegís se abre en Copilot o ChatGPT, en tu navegador. Eso pasa solo cuando lo pedís.
 
 **¿Cuánta memoria usan?**
 
-Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora Moderna usa de 7 a 16 MB, el Bloc Moderno de 3 a 18 MB, la Grabadora Moderna de 1 a 18 MB, Ejecutar Moderno de 2 a 15 MB y el Reloj Moderno de 1 a 17 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB, la Grabadora de sonidos unos 53 MB y el Reloj de 51 a 151 MB, según cuánto se usara.
+Depende de lo que estés haciendo. Medido en una PC con un Intel N95: la Calculadora Moderna usa de 7 a 20 MB, el Bloc Moderno de 3 a 18 MB, la Grabadora Moderna de 1 a 18 MB, Ejecutar Moderno de 2 a 15 MB y el Reloj Moderno de 1 a 17 MB. Los números más bajos son con el programa quieto o minimizado. Los más altos son mientras usás Ajustes, que bajan solos unos segundos después de salir de ahí. Con archivos grandes o grabando, pueden usar algo más. En la misma PC, los programas que vienen instalados en Windows usaban bastante más: la Calculadora unos 37 MB, el Bloc de notas unos 78 MB, la Grabadora de sonidos unos 53 MB y el Reloj de 51 a 151 MB, según cuánto se usara.
 
 **¿Qué necesito para usarlos?**
 
