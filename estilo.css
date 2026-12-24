@@ -26,6 +26,7 @@ nav a:hover{color:var(--tinta);border-color:var(--borde)}nav a[aria-current]{col
 .ico{filter:drop-shadow(0 10px 18px rgb(0 0 0/.5))}
 /* las cinco tarjetas de descarga */
 .tres{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:16px;padding:0 var(--lado)}
+@supports(grid-template-rows:subgrid){.tres article{display:grid!important;grid-row:span 6;grid-template-rows:subgrid;row-gap:0;align-content:start}.tres article>*{align-self:start}.tres .baja{justify-self:start;margin-top:0}.tres .asoma{align-self:end}}
 @media(max-width:1500px){.tres{grid-template-columns:repeat(6,1fr)}.tres article{grid-column:span 2}.tres article:nth-child(n+4){grid-column:span 3}}
 @media(max-width:1180px){.tres{grid-template-columns:repeat(2,1fr)}.tres article,.tres article:nth-child(n+4){grid-column:auto}.tres article:last-child{grid-column:1/-1}}
 .tres article{position:relative;isolation:isolate;background:var(--vidrio);border:1px solid var(--borde);border-radius:20px;padding:28px clamp(20px,2.2vw,30px) 0;display:flex;flex-direction:column;align-items:flex-start;overflow:hidden}
