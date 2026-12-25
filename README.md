@@ -32,12 +32,12 @@ Pestañas, formato, tablas y versiones anteriores, con la rapidez de un bloc de 
 - **Lo que no guardaste, vuelve.** Hace una copia cada pocos segundos. Si se corta la luz, al abrirlo está todo como lo dejaste.
 - **Formato y tablas.** Títulos, negrita, listas, enlaces y tablas de verdad: el texto largo baja de renglón adentro de la celda. Se guarda como Markdown, así lo abre cualquier editor.
 - **Versiones anteriores.** Conserva las últimas 20 versiones de cada archivo, para volver atrás.
-- **Buscar y reemplazar.** Con mayúsculas, palabra completa y expresiones regulares.
-- **Escribir mejor.** Usa el corrector de tu Windows y puede leer el texto en voz alta.
+- **Buscar y reemplazar.** Con mayúsculas, palabra completa y expresiones regulares, en una nota o en todas las pestañas a la vez.
+- **Escribir mejor.** Usa el corrector de tu Windows, que cambia solo de idioma según el texto, y puede leer el texto en voz alta.
 - **Un ícono para cada archivo.** Los txt, ini, json, csv y otros tipos se distinguen de un vistazo.
-- **Herramientas de escritura.** Un lápiz para reescribir, resumir o cambiar el tono de un texto. Se abre en Copilot o ChatGPT, en tu navegador, y se puede apagar.
+- **Herramientas de escritura.** Un lápiz para resumir, acortar, corregir, reescribir, alargar o cambiar el tono de un texto, adentro del Bloc. Usa una IA gratis que no pide cuenta ni clave. Si no responde, resumir, acortar y corregir funcionan sin internet. Con una clave gratis de Google Gemini, que es opcional, va más rápido. Se puede apagar.
 - **Plantillas.** Empezá una nota desde una lista de compras, de tareas, un acta de reunión o un diario. También podés guardar las tuyas.
-- **Vista previa e impresión.** Mirá las hojas antes de imprimir y elegí papel, orientación, márgenes y si va el nombre o el número de página.
+- **Vista previa e impresión.** Mirá las hojas antes de imprimir, con zoom, y elegí papel, orientación, márgenes y si va el nombre o el número de página.
 
 ## Grabadora Moderna
 
@@ -88,7 +88,7 @@ Cada vez que los abrís se fijan si hay una versión nueva y te avisan. La insta
 
 **¿Qué datos envían?**
 
-Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones. En el Bloc Moderno, si usás las herramientas de escritura, el texto que elegís se abre en Copilot o ChatGPT, en tu navegador. Eso pasa solo cuando lo pedís.
+Ninguno tuyo. Solo se conectan para ver si hay una versión nueva y, en la calculadora, para traer las cotizaciones. En el Bloc Moderno, si usás el lápiz de las herramientas de escritura, el texto que elegís se manda a una IA gratis (Pollinations) o, si pusiste tu clave, a Google Gemini. Si no responden, se abre en Copilot o ChatGPT, en tu navegador. Eso pasa solo cuando lo pedís, y en el plan gratis esos servicios pueden usar el texto para mejorar sus modelos.
 
 **¿Cuánta memoria usan?**
 
